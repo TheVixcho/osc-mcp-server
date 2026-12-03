@@ -4,3 +4,9 @@ dist/
 .DS_Store
 .env
 *.tsbuildinfo
+
+# Software propietario de Behringer/Music Tribe (NO redistribuir) - se descarga aparte
+X32-Edit/
+
+# Emulador X32 de terceros (pmaillot/X32-Behringer) - se clona aparte
+emulator-linux-src/
